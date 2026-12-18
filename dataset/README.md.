@@ -1,0 +1,95 @@
+# Dataset Preparation – AgileX Piper OpenVLA
+
+## 1. Overview
+
+The dataset was prepared to fine-tune the OpenVLA model for robotic manipulation tasks using the AgileX Piper robotic arm.
+
+The dataset contains visual observations, robot states, actions and natural-language task instructions. It is designed to help the model understand a scene and predict robot actions for pick-and-place operations.
+
+## 2. Dataset Objective
+
+The main objective is to train the OpenVLA model to perform tasks based on natural-language instructions and camera images.
+
+Example instruction:
+
+"Pick up the red cube and place it inside the white basket."
+
+## 3. Dataset Contents
+
+The dataset preparation includes:
+
+- Robot demonstration videos.
+- Camera images of the workspace.
+- Robot joint position information.
+- Gripper position information.
+- Robot action data.
+- Natural-language task instructions.
+- RLDS-formatted training data.
+
+## 4. Dataset Statistics
+
+| Parameter | Details |
+|---|---|
+| Dataset name | piper_dataset |
+| Number of trajectories | 200 |
+| Number of transitions | 37,759 |
+| Number of data shards | 32 |
+| RLDS dataset size | Approximately 2.3 GB |
+| Demonstration video collection | Approximately 4.8 GB |
+| Robot | AgileX Piper |
+| Data format | RLDS |
+| Image observation key | image |
+| Robot state key | state |
+| Action representation | 6 joint actions + 1 gripper action |
+
+## 5. Data Representation
+
+Each demonstration contains the following information:
+
+**Observation:**
+- Camera image of the robot workspace.
+- Robot joint positions.
+- Gripper state.
+
+**Action:**
+- Six joint action values.
+- One gripper action value.
+
+The model uses these observations and action representations during fine-tuning.
+
+## 6. Data Processing
+
+The collected data was converted into the RLDS format for compatibility with the OpenVLA training pipeline.
+
+The preprocessing included:
+
+1. Organising demonstration trajectories.
+2. Extracting camera observations.
+3. Preparing robot joint-state information.
+4. Converting robot actions into the required representation.
+5. Normalising gripper actions.
+6. Preparing the dataset for OpenVLA fine-tuning.
+
+## 7. Dataset Storage
+
+The complete dataset is stored separately because of its large file size.
+
+- Large demonstration videos will be hosted on Hugging Face.
+- RLDS training data will be hosted on Hugging Face.
+- Small sample images and dataset documentation will be maintained in this GitHub folder.
+
+**Hugging Face Dataset Link:** To be added after uploading.
+
+## 8. Dataset Usage
+
+The prepared dataset is used to fine-tune the pretrained OpenVLA model for AgileX Piper robotic manipulation.
+
+The dataset is loaded through the OpenVLA training pipeline using the dataset key:
+
+`piper_dataset`
+
+## 9. Important Note
+
+The dataset is specifically prepared for the AgileX Piper robotic arm. The action representation consists of six joint actions and one gripper action.
+
+The complete dataset files will be available through the Hugging Face repository.
