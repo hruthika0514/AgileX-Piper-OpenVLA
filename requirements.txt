@@ -1,0 +1,10 @@
+piper_sdk==0.7.0a1
+python-can
+numpy
+opencv-python
+Pillow
+requests
+fastapi
+uvicorn
+json-numpy
+draccus
