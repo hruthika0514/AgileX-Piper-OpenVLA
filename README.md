@@ -3,7 +3,7 @@
 
 ## 1. Project Overview
 
-This project focuses on developing a vision-language-action (VLA) based robotic manipulation system using the AgileX Piper robotic arm and OpenVLA.
+This project focuses on developing a Vision-Language-Action (VLA) based robotic manipulation system using the AgileX Piper robotic arm and OpenVLA.
 
 The system aims to understand natural-language instructions and visual information from a camera to perform robotic pick-and-place tasks.
 
@@ -19,14 +19,12 @@ The system aims to understand natural-language instructions and visual informati
 
 ## 3. System Architecture
 
-The proposed system follows this workflow:
-
 1. Camera captures the environment.
 2. User provides a natural-language instruction.
 3. Image and instruction are sent to OpenVLA.
 4. Fine-tuned OpenVLA predicts robotic actions.
-5. The predicted actions are processed by the deployment interface.
-6. AgileX Piper executes the corresponding movements.
+5. Predicted actions are processed by the deployment interface.
+6. AgileX Piper is intended to execute the corresponding movements.
 
 ## 4. Technologies Used
 
@@ -35,18 +33,16 @@ The proposed system follows this workflow:
 - PyTorch
 - Hugging Face
 - LoRA Fine-Tuning
-- TensorFlow Datasets / RLDS
+- RLDS Dataset
+- TensorFlow Datasets
 - AgileX Piper Robotic Arm
 - Piper SDK
 - CAN Communication
 - FastAPI
-- MATLAB (simulation and supporting work, where applicable)
 
 ## 5. Dataset
 
 A custom Piper dataset was prepared in RLDS format.
-
-Dataset information:
 
 - Number of trajectories: 200
 - Number of transitions: 37,759
@@ -55,13 +51,9 @@ Dataset information:
 - Robot state: Joint positions
 - Action representation: Six joint actions and one gripper action.
 
-The dataset is used for fine-tuning the OpenVLA model.
-
 ## 6. Model Fine-Tuning
 
 OpenVLA was fine-tuned using the prepared Piper dataset.
-
-Fine-tuning configuration:
 
 - Method: LoRA
 - LoRA rank: 32
@@ -89,7 +81,6 @@ AgileX-Piper-OpenVLA/
 ├── README.md
 ├── documentation/
 ├── dataset/
-├── matlab/
 ├── openvla/
 │   ├── training/
 │   ├── fine_tuning/
@@ -130,6 +121,3 @@ AgileX-Piper-OpenVLA/
 
 We acknowledge the developers of OpenVLA and AgileX Robotics for their software, documentation, and robotic hardware.
 
----
-
-**Project:** Vision-Language-Action Based Robotic Pick and Place Using AgileX Piper
