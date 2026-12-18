@@ -1,0 +1,16 @@
+{
+  "base_model": "openvla/openvla-7b",
+  "dataset_name": "piper_dataset",
+  "training_method": "LoRA",
+  "lora_rank": 32,
+  "lora_alpha": 16,
+  "lora_dropout": 0.0,
+  "target_modules": "all-linear",
+  "learning_rate": 0.0005,
+  "batch_size": 1,
+  "gradient_accumulation_steps": 8,
+  "max_steps": 4620,
+  "save_steps": 500,
+  "image_augmentation": true,
+  "quantization": false
+}
