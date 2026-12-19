@@ -12,4 +12,3 @@ This folder contains the experimental results and outputs of the AgileX Piper + 
 6. Training graphs
 7. Robot demonstration videos
 
-Actual screenshots, graphs and videos will be added here.
