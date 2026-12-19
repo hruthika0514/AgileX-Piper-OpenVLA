@@ -121,3 +121,12 @@ AgileX-Piper-OpenVLA/
 
 We acknowledge the developers of OpenVLA and AgileX Robotics for their software, documentation, and robotic hardware.
 
+## Hugging Face Repositories
+
+### Dataset
+[AgileX Piper OpenVLA Dataset](https://huggingface.co/datasets/Hruthikasaboji/piper-openvla-dataset)
+
+### Fine-Tuned Model
+[AgileX Piper OpenVLA Fine-Tuned Model](https://huggingface.co/Hruthikasaboji/piper-openvla-finetuned)
+
+
