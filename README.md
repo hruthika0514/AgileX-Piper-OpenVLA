@@ -93,9 +93,6 @@ AgileX-Piper-OpenVLA/
 │   └── can_configuration/
 ├── api/
 ├── results/
-│   ├── screenshots/
-│   ├── graphs/
-│   └── videos/
 ├── requirements.txt
 └── .gitignore
 ```
